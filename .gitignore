@@ -1,0 +1,94 @@
+# Maven / Java build
+target/
+build/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+*.hprof
+.attach_pid*
+!**/src/main/**/target/
+!**/src/test/**/target/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Maven extras (wrapper scripts + properties ARE committed)
+.mvn/wrapper/maven-wrapper.jar
+.flattened-pom.xml
+dependency-reduced-pom.xml
+release.properties
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+pom.xml.tag
+
+# Gradle
+.gradle/
+
+# Local runtime data (H2, avatars, mock print)
+data/
+logs/
+*.log
+*.mv.db
+*.trace.db
+*.lock.db
+last-print.bin
+
+# Secrets — keep *.example files
+.env
+.env.*
+!.env.example
+!**/.env.example
+firebase-service-account.json
+*serviceAccount*.json
+*credentials*.json
+secrets/
+application-local.yml
+application-local.yaml
+application-local.properties
+application-secret.yml
+application-secret.yaml
+application-secret.properties
+
+# IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.factorypath
+.settings/
+.springBeans
+.sts4-cache
+.apt_generated
+.vscode/
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+*.tmp
+
+# NetBeans
+nbproject/private/
+nbbuild/
+nbdist/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Cursor / local tooling
+.cursor/
+*.code-workspace
+
+# Spring Initializr leftover
+HELP.md
+.kotlin/
+jacoco.exec
